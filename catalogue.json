@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "settings": [],
+  "rules": [
+    {"id": "html-lang", "version": "1.0.0", "kind": "definite", "criteria": ["3.1.1"], "applies_to": "page: the root html element has a well-formed lang attribute"},
+    {"id": "page-title", "version": "1.0.0", "kind": "definite", "criteria": ["2.4.2"], "applies_to": "page: a title element with nonblank text exists"},
+    {"id": "img-alt", "version": "1.0.0", "kind": "definite", "criteria": ["1.1.1"], "applies_to": "element: img, input type=image, area with href, and role=img carry a text alternative (alt=\"\" on img is decorative)"},
+    {"id": "img-alt-meaning", "version": "1.0.0", "kind": "manual", "criteria": ["1.1.1"], "applies_to": "element: an image whose nonempty text alternative needs a human review of its meaning"},
+    {"id": "control-label", "version": "1.0.0", "kind": "definite", "criteria": ["1.3.1", "4.1.2"], "applies_to": "element: input (except hidden, submit, reset, button, image), select and textarea have a label, aria-label or aria-labelledby name"},
+    {"id": "control-label-weak-name", "version": "1.0.0", "kind": "heuristic", "criteria": ["1.3.1", "4.1.2"], "applies_to": "element: a form control named only by title or placeholder"},
+    {"id": "link-button-name", "version": "1.0.0", "kind": "definite", "criteria": ["4.1.2", "2.4.4"], "applies_to": "element: a with href, button, input type=submit/reset/button, role=button and role=link have an accessible name"},
+    {"id": "name-weak-title", "version": "1.0.0", "kind": "heuristic", "criteria": ["4.1.2"], "applies_to": "element: a link or button named only by title"},
+    {"id": "name-ref-duplicate-id", "version": "1.0.0", "kind": "heuristic", "criteria": ["1.3.1"], "applies_to": "element: a label for or aria-labelledby reference to an id that more than one element uses"},
+    {"id": "manual-review", "version": "1.0.0", "kind": "manual", "criteria": ["1.1.1", "1.4.3", "1.4.10", "1.4.11", "2.1.1", "2.4.2", "2.4.7", "2.4.11", "2.5.8", "4.1.2"], "applies_to": "site: criteria that need manual or browser review"}
+  ],
+  "manual_checklist": [
+    {"criterion": "1.1.1", "reason": "Whether each text alternative conveys the meaning of its image needs human judgement."},
+    {"criterion": "1.4.3", "reason": "Text contrast depends on computed styles and needs a browser check."},
+    {"criterion": "1.4.10", "reason": "Reflow at 320 CSS pixels depends on layout and needs a browser check."},
+    {"criterion": "1.4.11", "reason": "Non-text contrast of controls and graphics depends on computed styles and needs a browser check."},
+    {"criterion": "2.1.1", "reason": "Keyboard operation of every function needs a manual keyboard check."},
+    {"criterion": "2.4.2", "reason": "Whether page titles describe their topic or purpose needs human judgement."},
+    {"criterion": "2.4.7", "reason": "Visible keyboard focus depends on computed styles and needs a browser check."},
+    {"criterion": "2.4.11", "reason": "Whether focused elements are obscured depends on layout and needs a browser check."},
+    {"criterion": "2.5.8", "reason": "Target size and spacing depend on layout and need a browser check."},
+    {"criterion": "4.1.2", "reason": "Names, roles and states of dynamic or scripted widgets need an assistive-technology check."}
+  ],
+  "limits": [
+    "CSS-dependent visibility is not evaluated: only the hidden attribute, aria-hidden=\"true\", inert and template content hide elements from these rules.",
+    "Rules read static HTML elements, attributes and text; scripts are never run and accessible names are approximated.",
+    "A check with zero failures is not WCAG 2.2 conformance or certification.",
+    "Browser, keyboard, assistive-technology and manual checks remain required."
+  ]
+}

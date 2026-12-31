@@ -1,0 +1,14 @@
+Cargo.lock
+Cargo.toml
+NOTICES.md
+build-support.rs
+build.rs
+catalogue.json
+rust-toolchain.toml
+src/abi_tests.rs
+src/lib.rs
+src/report.rs
+src/report_tests.rs
+src/rules.rs
+src/rules_tests.rs
+src/tree.rs

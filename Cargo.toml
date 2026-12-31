@@ -1,0 +1,34 @@
+[package]
+name = "satz-plugin-accessibility"
+version = "0.1.0"
+edition = "2024"
+repository = "https://github.com/satz-rs/satz-plugin-accessibility"
+description = "Check rendered Satz pages for static accessibility problems."
+license = "MIT OR Apache-2.0"
+publish = false
+[workspace]
+[lib]
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+html5ever = "=0.35.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["unbounded_depth"] }
+satz-wit = "0.2"
+[build-dependencies]
+satz-wit = { version = "0.2", default-features = false, features = ["build"] }
+serde_json = { version = "1", features = ["unbounded_depth"] }
+sha2 = "0.10.9"
+
+[profile.dev]
+debug = 0
+incremental = false
+[profile.test]
+debug = 0
+incremental = false
+[profile.release]
+opt-level = 3
+lto = true
+panic = "abort"
+
+[lints.clippy]
+unwrap_used = "deny"
