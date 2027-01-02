@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1](https://github.com/satz-rs/satz-plugin-accessibility/compare/v0.2.0...v0.2.1) - 2027-01-02
+
+### Fixes
+
+- sign and attest the raw Wasm module ([#5](https://github.com/satz-rs/satz-plugin-accessibility/pull/5))
+
 ## [0.2.0](https://github.com/satz-rs/satz-plugin-accessibility/compare/v0.1.0...v0.2.0) - 2027-01-02
 
 ### Features

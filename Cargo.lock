@@ -261,7 +261,7 @@ dependencies = [
 
 [[package]]
 name = "satz-plugin-accessibility"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "html5ever",
  "satz-wit",
